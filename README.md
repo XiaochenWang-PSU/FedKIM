@@ -6,6 +6,8 @@ This is the repo of resource codes for FEDKIM. The implementation is heavily bas
 
 Please refer our [NeurIPS benchmark paper](https://github.com) for the preparation of data, runnable script as well as other useful information regarding the project. More details can also be found at corresponding [repo](https://github.com/psudslab/FEDMEKI).
 
+The processed task splits are available on Hugging Face: [xcwangpsu/FedMEKI](https://huggingface.co/datasets/xcwangpsu/FedMEKI).
+
 
 ## Local Training
 Federated training performed locally can be found at this [link](https://github.com/XiaochenWang-PSU/FedKIM/blob/master/FedKIM/src/local_FL.py).
